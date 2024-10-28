@@ -1,6 +1,4 @@
-1.	Getting Started
-
-1.1.	Installation Instructions
+# Installation Instructions
 
 Step 1: Navigate to the MAGMA GitHub page (https://github.com/xav1002/MAGMA).
 
