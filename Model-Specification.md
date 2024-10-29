@@ -1,39 +1,39 @@
 # Model Components
 The first step in creating kinetic models for biochemical reaction/bioreactor systems is to define the biological and chemical components that are relevant to the phenomena of interest within the system.
 
-![image](https://github.com/user-attachments/assets/9ddd3139-1b26-4130-9968-51a89a088fdb)
+![image](https://github.com/user-attachments/assets/4100f421-0e36-4321-965f-d3acecdac4d5)
 
-Fig. 1: MAGMA “Components” Tab.
+Fig. S1: MAGMA “Components” Tab.
 To define a new component:
-1.	Enter a valid name (see below) for the component (Fig. 1, Boxes 1,2).
-2.	Input an initial concentration value and unit (Fig. 1, Boxes 3,4).
-3.	Click “Add/Update”.
+1. Enter a valid name (see below) for the component (Fig. S1, Boxes 1,2).
+2. Input an initial concentration value and unit (Fig. S1, Boxes 3,4).
+3. Click “Add/Update”.
 To modify a component:
-1.	Select a component from dropdown (Fig. 1, Boxes 1,2).
-2.	Modify the initial concentration value and/or unit (Fig. 1, Boxes 3,4).
-3.	Click “Add/Update”.
+1. Select a component from dropdown (Fig. S1, Boxes 1,2).
+2. Modify the initial concentration value and/or unit (Fig. S1, Boxes 3,4).
+3. Click “Add/Update”.
 To modify the Liquid-Gas equilibrium specification for chemical components:
-1.	Select a component from dropdown (Fig. 1, Box 2).
-2.	Toggle component partitioning into the Gas phase by toggling the “Volatile” box (Fig. 1, Box 5).
-3.	If component can partition into Gas phase, input the appropriate Henry’s Law constants (constants can be obtained via the NIST Webbook [1]).
-4.	Click “Add/Update”.
+1. Select a component from dropdown (Fig. S1, Box 2).
+2. Toggle component partitioning into the Gas phase by toggling the “Volatile” box (Fig. S1, Box 5).
+3. If component can partition into Gas phase, input the appropriate Henry’s Law constants (constants can be obtained via the NIST Webbook [1]).
+4. Click “Add/Update”.
 To set a component as a “Suspended Solid Sorbent”:
-1.	Select a component from dropdown (Fig. 1, Box 2).
-2.	Change the chemical “Type” to “Suspended Solid Sorbent” (Fig. 1, Box 6).
-3.	Click “Add/Update”.
+1. Select a component from dropdown (Fig. S1, Box 2).
+2. Change the chemical “Type” to “Suspended Solid Sorbent” (Fig. S1, Box 6).
+3. Click “Add/Update”.
 
-![image](https://github.com/user-attachments/assets/da61bae6-96c3-40d3-95f9-bca7d08c2bee)
+![image](https://github.com/user-attachments/assets/3da14b6f-f3b7-4f69-85bd-64d90eb8d13d)
 
-Fig. 2: Specification of Suspended Solid Sorbent Equilibrium Models.
+Fig. S2: Specification of Suspended Solid Sorbent Equilibrium Models.
 
 To modify the Liquid-Suspended Solid Sorbent equilibrium specification for chemical components:
-1.	Select a component of type “Suspended Solid Sorbent” from dropdown (Fig. 2, Box 1).
-2.	Select the appropriate “Compatible Solute” and “Sorption Equilibrium Model”.
-3.	Input “Sorption Equilibrium Model” constants as needed (Fig. 2, Box 2).
-4.	Click “Add” (Fig. 2, Box 3) to add or “Remove” (Fig. 2, Box 4) to remove a “Compatible Solute” to the selected “Suspended Solid Sorbent”.
+1. Select a component of type “Suspended Solid Sorbent” from dropdown (Fig. S2, Box 1).
+2. Select the appropriate “Compatible Solute” and “Sorption Equilibrium Model”.
+3. Input “Sorption Equilibrium Model” constants as needed (Fig. S2, Box 2).
+4. Click “Add” (Fig. S2, Box 3) to add or “Remove” (Fig. S2, Box 4) to remove a “Compatible Solute” to the selected “Suspended Solid Sorbent”.
 To remove a component:
-1.	Select a component from dropdown (Fig. 1, Box 1,2).
-2.	Click “Remove”.
+1. Select a component from dropdown (Fig. S1, Box 1,2).
+2. Click “Remove”.
 
 Notes for all Components:
 
@@ -52,34 +52,34 @@ Notes for Chemical Components:
 # Environmental Conditions
 Environmental conditions such as bioreactor geometry, incident light intensity (light intensity at surface of photobioreactor), and initial temperature/pressure/culture volume, etc. can be defined in the “Environment” tab. This tab also enables specification of the light attenuation model.
 
-![image](https://github.com/user-attachments/assets/2b8d1ad8-6d52-4d18-8670-2360e990c1f2)
+![image](https://github.com/user-attachments/assets/3f08f1d2-83bd-496d-a5c5-43a4f8eeec44)
 
 Fig. S3: MAGMA “Environment” Tab.
 
 Specifying Model Runtime, Initial Temperature, Initial Pressure, Initial Culture Volume, Initial pH:
-1. Select the parameter of interest from the “Parameter” dropdown (Fig. 3, Box 1).
-2. Input desired value for the parameter of interest (Fig. 3, Box 2).
+1. Select the parameter of interest from the “Parameter” dropdown (Fig. S3, Box 1).
+2. Input desired value for the parameter of interest (Fig. S3, Box 2).
 3. Click either of the “Update” buttons.
 
 Specifying Incident Light Intensity:
-1. Input a value for incident light intensity into “I_0 (t)” field (Fig. 3, Box 3).
+1. Input a value for incident light intensity into “I_0 (t)” field (Fig. S3, Box 3).
 2. The incident light intensity can be a numerical constant (e.g., “1000”), or a function of the variable “t” (e.g., “500*sin(t*pi/24)” results in an incident light intensity function of I_0 (t)=500sin⁡(π/24 t)).
 3. Click either of the “Update” buttons.
 
 Specifying Bioreactor Geometry:
-1. Select a Bioreactor Geometry (Fig. 3, Box 4).
+1. Select a Bioreactor Geometry (Fig. S3, Box 4).
 2. Specify all relevant dimensions; based on the Bioreactor Geometry selection, MAGMA will provide input fields for all necessary dimensional specifications.
 3. Click either of the “Update” buttons.
 
 Specifying Light Attenuation Models:
-1. Select a Light Attenuation Model (Fig. 3, Box 5). The function representing the model will be displayed upon selection.
+1. Select a Light Attenuation Model (Fig. S3, Box 5). The function representing the model will be displayed upon selection.
 2. Select the biological and/or chemical component(s) in the liquid phase that will have a light attenuation effect.
 > E.g., if only “Biological Components” is checked, then the average light intensity will only be a function of bioreactor geometry and biomass concentration; if “Chemical Components (Liquid Phase)” is also checked, then the average light intensity will be a function of bioreactor geometry and biomass and chemical concentration.
 3. Click either of the “Update” buttons.
 
 Notes:
-* The environmental parameters are summarized in the table (Fig. 3, Box 6).
-* A schematic of the selected Bioreactor Geometry is displayed upon geometry selection (Fig. 3, Box 7).
+* The environmental parameters are summarized in the table (Fig. S3, Box 6).
+* A schematic of the selected Bioreactor Geometry is displayed upon geometry selection (Fig. S3, Box 7).
 * Average light intensity: light intensity averaged over the geometry of the photobioreactor.
 
 # Input/Output Mass Flow Streams and Mass Transfer Kinetics
@@ -87,7 +87,7 @@ MAGMA enables users to define mass flow streams entering and exiting the bioreac
 
 MAGMA enables users to define interphase mass transfer functions for chemical components that exist in multiple phases (e.g., CO_2 may exist in the aqueous and gas phases). The phases that chemical components exist in, and the equilibrium phase partitioning definitions are specified on the “Components” Tab; mass transfer kinetic expressions for relevant components across phase boundaries are defined in the “Mass Transfer” Tab. For more details on the theoretical basis for the mass transfer expressions used in MAGMA, see "Miscellaneous"=>"More on Mass Transfer Theory Utilized in MAGMA".
  
-![image](https://github.com/user-attachments/assets/f7a81db9-4e8a-4926-8939-4600595106c6)
+![image](https://github.com/user-attachments/assets/3f1b0aa2-aa6a-427d-95e8-4d70047b901d)
 
 Fig. S4: MAGMA “Mass Transfer” Tab.
 
@@ -133,7 +133,7 @@ Notes for Interphase Mass Transfer Kinetics Specification:
 # Biochemical Reactions
 MAGMA enables users to customize the rate of change functions for biochemical reactions and biomass growth in the liquid phase. To assist with the specification of these reaction rate functions, MAGMA provides a table of system variables (including biological/chemical component concentrations, bioreactor environmental conditions, etc.) that can be used to define reaction rate functions. MAGMA also has a built-in library of biological growth models that the user can use to complex biomass growth rate equations that are functions of other system variables. As the user modifies reaction rate functions, MAGMA will pretty-print the user’s input for ease of reading. The user may desire to reuse a common expression in multiple reaction rate functions in the system; MAGMA allows the creation of “helper functions” that can define a large expression as a short symbol, allowing the user to create more concise reaction rate equations and reduce opportunities for user error.
 
-![image](https://github.com/user-attachments/assets/114da375-ae46-4d8a-8ba5-185a2bb62bd6)
+![image](https://github.com/user-attachments/assets/95ef8c45-d608-4cfe-961c-3551ff2c2f64)
  
 Fig. S5: MAGMA “Reactions” Tab.
 Specifying Rate Functions for Biochemical Reactions and Biomass Growth:
@@ -159,7 +159,7 @@ Deleting a Helper Function:
 # Specifying Model Parameter Values
 When constructing reaction rate functions, the user can input custom symbols representing parameters. Any symbols (alphabetical characters) inputted to function values that do not match system variable symbols will be recognized by MAGMA as constant parameters and compiled into tables in the “Parameters” Tab, where the user can define values for each parameter.
 
-![image](https://github.com/user-attachments/assets/4aa27039-1017-489d-84c3-a60d157fb857)
+![image](https://github.com/user-attachments/assets/360191f5-c488-457f-9259-2c2998a6dcb2)
 
 Fig. S6: MAGMA “Parameters” Tab.
 
