@@ -1,6 +1,6 @@
 MAGMA provides a graphical user interface designed to simplify the process of fitting models to experimental data with nonlinear regression. Nonlinear regression is performed using the “Regression” Tab and associated sub-windows.
 
-![image](https://github.com/user-attachments/assets/e40ca247-fe04-42d0-811f-e90229a37209)
+![image](https://github.com/user-attachments/assets/6f07ab3f-47dc-44a5-a941-82dd66db7996)
  
 Fig. S7: MAGMA “Regression” Tab.
 
@@ -20,7 +20,7 @@ In regression problems, the initial guesses for parameter values can have a sign
 
 # Regression Solver Specifications
 
-![image](https://github.com/user-attachments/assets/9d9661c4-b2a5-41d5-8ddb-83004c47dc28)
+![image](https://github.com/user-attachments/assets/eb1658a9-b418-4c41-8759-f78b94fa11f2)
 
 Fig. S8: MAGMA “Regression Specifications” window.
 MATLAB provides a variety of nonlinear regression solvers, and each solver gives the user many options to control the solver behavior. MAGMA implements the MATLAB “lsqcurvefit” and “nlinfit” nonlinear regression solvers; additional details on the options for these specific solvers can be found on the MATLAB Documentation pages for these two solvers. The “Regression Specifications” window (Fig. S8) provides an interface to choose a nonlinear regression solver, set the options for that solver, and modify the initial guess values for PVRs. To open the “Regression Specifications” window, click the “Regression Specifications” button (Fig. S7).
@@ -30,7 +30,7 @@ Once all PVRs and regression specifications have been made, the regression probl
 
 # Regression Analysis
 
-![image](https://github.com/user-attachments/assets/9cf183d2-9447-4ed1-8ef1-970e57792be9)
+![image](https://github.com/user-attachments/assets/ac0f3cf6-7b34-48c0-ae78-c7ca85d69bc9)
 
 Fig. S9: MAGMA “Regression Analysis” window.
 In MAGMA, regression analysis helps the user evaluate how well their model describes the training data (goodness-of-fit), and the quality of parameter estimations from the regression. Goodness-of-fit is a measure of how accurate the fitted model is to the training data. The metrics that MAGMA uses for goodness-of-fit are the normalized root mean squared error (NRMSE) and the coefficient of determination (R2) of the fitted model relative to the training data (as goodness-of-fit increases, NRMSE approaches 0 and R2 approaches 1). When the goodness-of-fit is low, the model may be “over-constrained”, meaning there is not enough flexibility (PVRs) for the regression solver to vary to make the model accurate to the training data. When goodness-of-fit is high, it means the model is accurate to the training data; however, in cases where a model is “overfitted”, meaning it is too specific to the training data (and non-generalizable to other conditions/datasets), the goodness-of-fit can also be high. 
