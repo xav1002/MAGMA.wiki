@@ -1,6 +1,6 @@
 # Sharing MAGMA Simulations
 
-![image](https://github.com/user-attachments/assets/18cf4bed-e876-49a6-b9df-3693e99b6987)
+![image](https://github.com/user-attachments/assets/82f5bd12-a617-4838-8730-24521ac87326)
 
 Fig. S14: MAGMA "Home" Tab.
 Users can use the “Home” Tab to create new models (i.e., set MAGMA UI back to default to start creating a model from scratch), load models from files, and save models to files. MAGMA models are saved as JSON files to enable convenient sharing between users. The “Home” Tab provides the user text fields to input a name, description, and literature references for the model. The table (Fig. S14, Box 1) summarizes the biological and chemical components in the model.
@@ -40,7 +40,7 @@ The MAGMA console provides the user with status updates whenever the user makes 
 
 # ChatGPT-4o Data Tabulation Workflow
 
-![image](https://github.com/user-attachments/assets/ae93a5c3-9183-45dc-97e1-cd8925165a4c)
+![image](https://github.com/user-attachments/assets/8a1441ee-753f-4359-87fa-8773b8b3073f)
 
 Fig. S15: Schematic of ChatGPT-4o data tabulation and MAGMA model fitting workflow. Data from published figures can be interpreted and tabulated using ChatGPT-4o; tabulated data can be inputted to MAGMA to fit kinetic models.
 
