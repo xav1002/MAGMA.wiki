@@ -54,25 +54,29 @@ Environmental conditions such as bioreactor geometry, incident light intensity (
 ![image](https://github.com/user-attachments/assets/2b8d1ad8-6d52-4d18-8670-2360e990c1f2)
 
 Fig. S3: MAGMA “Environment” Tab.
+
 Specifying Model Runtime, Initial Temperature, Initial Pressure, Initial Culture Volume, Initial pH:
-	Select the parameter of interest from the “Parameter” dropdown (Fig. 3, Box 1).
-	Input desired value for the parameter of interest (Fig. 3, Box 2).
-	Click either of the “Update” buttons.
+1. Select the parameter of interest from the “Parameter” dropdown (Fig. 3, Box 1).
+2. Input desired value for the parameter of interest (Fig. 3, Box 2).
+3. Click either of the “Update” buttons.
+
 Specifying Incident Light Intensity:
-	Input a value for incident light intensity into “I_0 (t)” field (Fig. 3, Box 3).
-	The incident light intensity can be a numerical constant (e.g., “1000”), or a function of the variable “t” (e.g., “500*sin(t*pi/24)” results in an incident light intensity function of I_0 (t)=500sin⁡(π/24 t)).
-	Click either of the “Update” buttons.
+1. Input a value for incident light intensity into “I_0 (t)” field (Fig. 3, Box 3).
+2. The incident light intensity can be a numerical constant (e.g., “1000”), or a function of the variable “t” (e.g., “500*sin(t*pi/24)” results in an incident light intensity function of I_0 (t)=500sin⁡(π/24 t)).
+3. Click either of the “Update” buttons.
+
 Specifying Bioreactor Geometry:
-	Select a Bioreactor Geometry (Fig. 3, Box 4).
-	Specify all relevant dimensions; based on the Bioreactor Geometry selection, MAGMA will provide input fields for all necessary dimensional specifications.
-	Click either of the “Update” buttons.
+1. Select a Bioreactor Geometry (Fig. 3, Box 4).
+2. Specify all relevant dimensions; based on the Bioreactor Geometry selection, MAGMA will provide input fields for all necessary dimensional specifications.
+3. Click either of the “Update” buttons.
+
 Specifying Light Attenuation Models:
-	Select a Light Attenuation Model (Fig. 3, Box 5).
-	The function representing the model will be displayed upon selection.
-	Select the biological and/or chemical component(s) in the liquid phase that will have a light attenuation effect.
-	E.g., if only “Biological Components” is checked, then the average light intensity will only be a function of bioreactor geometry and biomass concentration; if “Chemical Components (Liquid Phase)” is also checked, then the average light intensity will be a function of bioreactor geometry and biomass and chemical concentration.
-	Click either of the “Update” buttons.
+1. Select a Light Attenuation Model (Fig. 3, Box 5). The function representing the model will be displayed upon selection.
+2. Select the biological and/or chemical component(s) in the liquid phase that will have a light attenuation effect.
+> E.g., if only “Biological Components” is checked, then the average light intensity will only be a function of bioreactor geometry and biomass concentration; if “Chemical Components (Liquid Phase)” is also checked, then the average light intensity will be a function of bioreactor geometry and biomass and chemical concentration.
+3. Click either of the “Update” buttons.
+
 Notes:
-	The environmental parameters are summarized in the table (Fig. 3, Box 6).
-	A schematic of the selected Bioreactor Geometry is displayed upon geometry selection (Fig. 3, Box 7).
-	Average light intensity: light intensity averaged over the geometry of the photobioreactor.
+* The environmental parameters are summarized in the table (Fig. 3, Box 6).
+* A schematic of the selected Bioreactor Geometry is displayed upon geometry selection (Fig. 3, Box 7).
+* Average light intensity: light intensity averaged over the geometry of the photobioreactor.
