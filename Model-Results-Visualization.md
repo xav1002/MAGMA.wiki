@@ -1,6 +1,6 @@
 MAGMA utilizes MATLAB’s plotting features to generate plots of modeling results. MAGMA provides features for efficient specification of plot types and data that is present on plots. Once plots have been generated, the user can directly modify the styling with MATLAB’s plot interface. MAGMA can generate 2-dimensional (2D, scatter) and 3-dimensional (3D, surface) plots.
 
-![image](https://github.com/user-attachments/assets/67ae5662-82da-41e4-9719-c9ed9d4e5742)
+![image](https://github.com/user-attachments/assets/10eb9960-5977-4929-a3c7-674a3e41b062)
  
 Fig. S12: MAGMA “Plot Customization” Tab while modifying a 2D plot.
 
@@ -64,7 +64,7 @@ Specifying Axis/Variable Units:
 
 # 3-Dimensional Plotting
 
-![image](https://github.com/user-attachments/assets/fdb3423d-e907-4159-a895-88c4ad0893fd)
+![image](https://github.com/user-attachments/assets/f75cf668-0877-4272-8904-aef4e8747e52)
 
 Fig. S13: MAGMA “Plot Customization” Tab while modifying a 3D plot.
 Plotting with Initial Conditions:
