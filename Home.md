@@ -1,4 +1,4 @@
-Welcome to the MAGMA wiki!
+Welcome to the MAGMA Wiki!
 
 This is the main documentation page for the Microbe and Algal Growth Modeling Application (MAGMA).
 
