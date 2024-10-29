@@ -148,6 +148,7 @@ Adding a New Helper Function:
 1. Click the “Add New” button in the “Helper Functions” Panel.
 2. Input the helper function name (Fig. S5, Box 6), symbol (Fig. S5, Box 7), and function value (Fig. S5, Box 8).
 3. Click the “Update” button in the “Helper Functions” panel.
+
 Note:
 * The helper function symbol will show up in the system variable symbol table as a symbol that can be used to define reaction rate functions. The helper function value can also contain system variable symbols.
 
@@ -167,5 +168,6 @@ Modifying Parameter Name, Value, and Units:
 2. Select the parameter by symbol or number (Fig. S6, Box 2).
 3. Input values for the parameter name, value, and units (Fig. S6, Box 3).
 4. Click the “Update” button.
+
 Note:
 * Some functions contain parameters that are set automatically by MAGMA and cannot be modified; for these parameters, the “Editable” column will be false.
