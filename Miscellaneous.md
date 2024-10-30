@@ -46,8 +46,8 @@ Fig. S15: Schematic of ChatGPT-4o data tabulation and MAGMA model fitting workfl
 
 Currently, the ChatGPT-4o data tabulation and MAGMA model fitting workflow requires many instances of user intervention at intermediate steps in the process. MAGMA cannot develop kinetic models based purely on tabulated data input; model components, ROC functions, and other specifications must be defined by the user. Additionally, MAGMA has not yet implemented an automated ChatGPT-4o figure reading feature; users must input images of published figures to ChatGPT-4o to obtain tabulated data. Future development goals include automating reading of published literature and the model development workflow so that MAGMA can accept a set of literature and return fitted kinetic models without any user intervention in intermediate steps.
 
-# Case Study 2: Analysis of Effect of Dilution Rate on Steady-State Concentration Profiles
-Additional details for the continuous culture simulation based on case study 2 (RPET example) are provided. Equations 13-15 (corresponding to Eq. 13-15 in main article) show how the governing equations are modified from case study 2 to simulate continuous culture (see bolded terms). These equations correspond to the results shown in Fig. 4D in the main article.
+# Case 2: Analysis of Effect of Dilution Rate on Steady-State Concentration Profiles
+Additional details for the continuous culture simulation based on Case 2 (RPET example) are provided. Equations 13-15 (corresponding to Eq. 13-15 in main article) show how the governing equations are modified from Case 2 to simulate continuous culture (see bolded terms). These equations correspond to the results shown in Fig. 4D in the main article.
 
 RPET Biomass Concentration [OD600], Equation 13:
 
